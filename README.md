@@ -26,20 +26,20 @@ Multi-stage Dockerfiles separate build toolchains from lightweight runtime image
 
 #### Container Images (Docker Hub)
 
-- Backend: `jayantsingh89/food-ordering-backend:1.0.0` (and `:latest`) — `https://hub.docker.com/r/jayantsingh89/food-ordering-backend`
-- Frontend: `jayantsingh89/food-ordering-frontend:1.0.0` (and `:latest`) — `https://hub.docker.com/r/jayantsingh89/food-ordering-frontend`
+- Backend: `jayantsailor/food-ordering-backend:1.0.0` (and `:latest`) — `https://hub.docker.com/r/jayantsailor/food-ordering-backend`
+- Frontend: `jayantsailor/food-ordering-frontend:1.0.0` (and `:latest`) — `https://hub.docker.com/r/jayantsailor/food-ordering-frontend`
 
 ```bash
 # Build images
-docker build -t jayantsingh89/food-ordering-backend:1.0.0 -t jayantsingh89/food-ordering-backend:latest ./backend
-docker build -t jayantsingh89/food-ordering-frontend:1.0.0 -t jayantsingh89/food-ordering-frontend:latest ./frontend
+docker build -t jayantsailor/food-ordering-backend:1.0.0 -t jayantsailor/food-ordering-backend:latest ./backend
+docker build -t jayantsailor/food-ordering-frontend:1.0.0 -t jayantsailor/food-ordering-frontend:latest ./frontend
 
 # Push images to Docker Hub
-docker login -u jayantsingh89
-docker push jayantsingh89/food-ordering-backend:1.0.0
-docker push jayantsingh89/food-ordering-backend:latest
-docker push jayantsingh89/food-ordering-frontend:1.0.0
-docker push jayantsingh89/food-ordering-frontend:latest
+docker login -u jayantsailor
+docker push jayantsailor/food-ordering-backend:1.0.0
+docker push jayantsailor/food-ordering-backend:latest
+docker push jayantsailor/food-ordering-frontend:1.0.0
+docker push jayantsailor/food-ordering-frontend:latest
 ```
 
 ### Part B — Kubernetes Manifests (`k8s/`)
